@@ -1,0 +1,15 @@
+- [Node.js](https://nodejs.org/en/download/) 16.14.2 or later
+- [PHP](https://www.php.net/downloads.php) 8.0 or later with following extensions enabled
+  - BCMath
+  - Ctype
+  - cURL
+  - DOM
+  - Fileinfo
+  - JSON
+  - Mbstring
+  - OpenSSL
+  - PCRE
+  - PDO
+  - Tokenizer
+  - XML
+- [Composer](https://getcomposer.org/download/) v2.3.3 or later
