@@ -1,7 +1,7 @@
 Sevit has a few server requirements. Please make sure your server meets the following requirements before starting [installation](https://github.com/codewaft/sevit/wiki/Installation).
 
 - [Node.js](https://nodejs.org/en/download/) 16.14.2 or later
-- [PHP](https://www.php.net/downloads.php) 8.0 or later with following extensions enabled
+- [PHP](https://www.php.net/downloads.php) 8.0 or later with the following extensions enabled
   - BCMath
   - Ctype
   - cURL
