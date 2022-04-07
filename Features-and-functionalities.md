@@ -1,5 +1,3 @@
-### Features and functionalities
-
 - First of all it is free and open-source!
 - Authentication protected administration console.
 - Hassle-free interfaces to manage contact groups, contacts, message templates, and broadcasts.
