@@ -1,3 +1,5 @@
+Please make sure your server meets all the [server requirements](https://github.com/codewaft/sevit/wiki/Server-requirements) before starting the installation.
+
 1. Download latest Sevit release from [Releases](https://github.com/codewaft/sevit/releases).
 2. Copy the downloaded package to your server and extract it.
 3. Change directory to root of the project.
