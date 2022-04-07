@@ -15,3 +15,5 @@ Sevit has a few server requirements. Please make sure your server meets the foll
   - Tokenizer
   - XML
 - [Composer](https://getcomposer.org/download/) v2.3.3 or later
+- [Cron](https://en.wikipedia.org/wiki/Cron)
+- A web server, [Nginx](http://nginx.org/en/download.html) or [Apache](https://httpd.apache.org/download.cgi)
