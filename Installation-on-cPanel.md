@@ -56,4 +56,4 @@ npm run prod
 * * * * * cd /path/to/sevit && php artisan schedule:run >> /dev/null 2>&1
 ```
 
-Once the installation completed, you can go to your domain name (`APP_URL`) and sign in using admin username (`APP_USER_USERNAME`) and password (`APP_USER_PASSWORD`) you set on `.env` file.
+Once the installation completed, you can go to your domain name and sign in using admin username (`APP_USER_USERNAME`) and password (`APP_USER_PASSWORD`) you set on `.env` file.
