@@ -1,7 +1,7 @@
-- First of all it is free and open-source!
+- First of all, it is free and open-source!
 - Authentication protected administration console.
 - Hassle-free interfaces to manage contact groups, contacts, message templates, and broadcasts.
-- Schedule ulimited bulk broadcasting by targetting specific contact groups or all contacts.
+- Schedule unlimited bulk broadcasting by targetting specific contact groups or all contacts.
 - Bulk import contacts using spreadsheets (CSV).
 - Phone number lookup and validation.
 - Manage it from anywhere, from desktop, tablet, or mobile.
