@@ -76,7 +76,7 @@ npm run prod
 15. Set document root to `public/` using `.htaccess`.
 ```apacheconf
 <IfModule mod_rewrite.c>
-  DirectoryIndex public/index.php
+  DirectoryIndex sevit/public/index.php
 </IfModule>
 ```
 
