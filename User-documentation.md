@@ -6,7 +6,7 @@
 2. Enter your username in **Username** field.
 3. Enter your password in **Password** field.
 4. Click **Sign in** button to sign in into Sevit.
-5. The page will be redirect to broadcasts page after successful authentication.
+5. The page will be redirected to broadcasts page after successful authentication.
 <img src="https://user-images.githubusercontent.com/34391727/162711120-f3996fcd-9976-4389-8a41-e664677c31bc.png" width="640" />
 
 
@@ -46,7 +46,7 @@
 2. Click **Delete** action of the group you want to delete from groups table.
 <img src="https://user-images.githubusercontent.com/34391727/162713163-fb7b5601-c97a-448d-8448-69e3ed70771b.png" width="640" />
 
-3. Confirm the delete by clicking **YES** button of the confirm box.
+3. Confirm the delete by clicking **YES** button on the confirm box.
 
 ## Contacts
 
@@ -73,7 +73,7 @@
 
 1. Click **Contacts** menu item on sidebar.
 2. Click **Import** button.
-3. Choose contact csv file by uploading to **Contacts** field.
+3. Choose contact csv file by uploading it to **Contacts** field.
 <img src="https://user-images.githubusercontent.com/34391727/162716983-927f64c9-ea01-428a-a984-cae41fbb1b55.png" width="640" />
 
 4. Click **Import contacts** button.
@@ -82,7 +82,7 @@
 
 1. Click **Contacts** menu item on sidebar.
 2. Click **Export** button.
-3. Contacts will be downloaded once the data retrieved.
+3. Contacts will be downloaded once the data is retrieved.
 <img src="https://user-images.githubusercontent.com/34391727/162717373-f7a7ddc0-038a-45e7-a716-c9fbef7001ed.png" width="640" />
 
 
@@ -103,7 +103,7 @@
 2. Click **Delete** action of the contact you want to delete from contacts table.
 <img src="https://user-images.githubusercontent.com/34391727/162721346-c6665778-ff82-4f2e-9725-a44324bb3046.png" width="640" />
 
-3. Confirm the delete by clicking **YES** button of the confirm box.
+3. Confirm the delete by clicking **YES** button on the confirm box.
 
 ## Templates
 
@@ -141,7 +141,7 @@
 2. Click **Delete** action of the template you want to delete from templates table.
 <img src="https://user-images.githubusercontent.com/34391727/162724062-b896b575-2942-46fa-9b2b-c4c16adcff29.png" width="640" />
 
-3. Confirm the delete by clicking **YES** button of the confirm box.
+3. Confirm the delete by clicking **YES** button on the confirm box.
 
 ## Broadcasts
 
@@ -174,7 +174,7 @@
 ### View broadcast messages
 
 1. Click **Broadcasts** menu item on sidebar.
-2. Click **Messages** action of the broadcast you want to view broadcast messges in broadcasts table.
+2. Click **Messages** action of the broadcast you want to view broadcast messages in broadcasts table.
 <img src="https://user-images.githubusercontent.com/34391727/162724732-924b8ff3-efcd-444a-9c10-6166823b57d8.png" width="640" />
 
 ### Edit broadcast
@@ -197,4 +197,4 @@
 2. Click **Delete** action of the broadcast you want to delete from broadcasts table.
 <img src="https://user-images.githubusercontent.com/34391727/162725049-9cb698c2-eb19-4877-b15f-c35f83ccbdb0.png" width="640" />
 
-3. Confirm the delete by clicking **YES** button of the confirm box.
+3. Confirm the delete by clicking **YES** button on the confirm box.
