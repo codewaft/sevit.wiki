@@ -28,47 +28,54 @@ TWILLIO_ACCOUNT_SID= # Twillio account SID
 TWILLIO_AUTH_TOKEN= # Twillio account auth token
 TWILLIO_PHONE_NUMBER= # Twillio phone number
 ```
-4. Install and setup <b>Sail</b> CLI interface by running following command.
+6. Install and setup <b>Sail</b> CLI interface by running following commands.
 ```sh
 docker run --rm \
   -u "$(id -u):$(id -g)" \
   -v $(pwd):/var/www/html \
   -w /var/www/html \
   laravelsail/php81-composer:latest \
-  composer install --ignore-platform-reqs \
-  && php artisan sail:install
+  composer install --ignore-platform-reqs
 ```
-1. Set a alias named `sail` in your shell startup file for the script `./vendor/bin/sail`.
+```sh
+docker run --rm \
+  -u "$(id -u):$(id -g)" \
+  -v $(pwd):/var/www/html \
+  -w /var/www/html \
+  laravelsail/php81-composer:latest \
+  php artisan sail:install
+```
+7. Set a alias named `sail` in your shell startup file for the script `./vendor/bin/sail`.
 ```sh
 alias sail='[ -f sail ] && bash sail || bash vendor/bin/sail'
 ```
-2. Start containers using Sail by running following command.
+1. Start containers by running following command.
 ```sh
 sail up -d
 ```
-7. Generate application key by running following command.
+9. Generate application key by running following command.
 ```sh
 sail artisan key:generate
 ```
-8. Setup database by running following command.
+10. Setup database by running following command.
 ```sh
 sail artisan migrate:fresh --seed
 ```
-9. Optimize configuration, route and view loading by running following command.
+11. Optimize configuration, route and view loading by running following command.
 ```sh
 sail artisan config:cache
 sail artisan route:cache
 sail artisan view:cache
 ```
-1.   Install the frontend dependencies by running following command.
+12.   Install the frontend dependencies by running following command.
 ```sh
 sail npm install
 ```
-1.  Create a production ready build of frontend by running following command.
+13.  Create a production ready build of frontend by running following command.
 ```sh
 sail npm run prod
 ```
-12.  Set a Cron job for every minutes to run `sail artisan schedule:run` command from `sevit` directory.
+14.  Set a Cron job for every minutes to run `sail artisan schedule:run` command from `sevit` directory.
 ```sh
 * * * * * cd /path/to/sevit && sail artisan schedule:run >> /dev/null 2>&1
 ```
