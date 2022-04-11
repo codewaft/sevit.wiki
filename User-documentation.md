@@ -117,7 +117,7 @@
 3. Enter broadcast title in **Title** field.
 4. Select template in **Template** field.
 5. Select target in **Target** field.
-6. Select groups in **Groups** field if target is groups.
+6. Select groups in **Groups** field if target is **Groups**.
 7. Choose schedule time in **Schedule** field.
 8. Click **Create broadcast** button.
 
@@ -138,7 +138,7 @@
 3. Update broadcast title in **Title** field.
 4. Update template in **Template** field.
 5. Update target in **Target** field.
-6. Update groups in **Groups** field if target is groups.
+6. Update groups in **Groups** field if target is **Groups**.
 7. Update schedule time in **Schedule** field.
 5. Click **Edit broadcast** button.
 
