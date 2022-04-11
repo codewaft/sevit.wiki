@@ -1,8 +1,26 @@
-Please make sure your server meets all the [server requirements](https://github.com/codewaft/sevit/wiki/Server-requirements) before starting the installation.
+## Server requirements
+Sevit has a few server requirements to install on cPanel. Please make sure your server meets the following requirements before starting [installation](https://github.com/codewaft/sevit/wiki/Installation-on-cPanel#Installation).
 
+- [Node.js](https://nodejs.org/en/download/) 16.14.2 or later
+- [PHP](https://www.php.net/downloads.php) 8.0 or later with the following extensions enabled
+  - BCMath
+  - Ctype
+  - cURL
+  - DOM
+  - Fileinfo
+  - JSON
+  - Mbstring
+  - OpenSSL
+  - PCRE
+  - PDO
+  - Tokenizer
+  - XML
+- [Composer](https://getcomposer.org/download/) v2.3.3 or later
+
+## Installation
 1. Download latest Sevit release from [Releases](https://github.com/codewaft/sevit/releases).
 2. Log in to your cPanel account.
-3. Upload the downloaded package to your server using **File Manager** and extract it.
+3. Upload the downloaded package to `public_html` using **File Manager** and extract it.
 4. Change directory to `sevit`.
 5. Copy example environment variable configuration file `.env.example` to `.env`.
 6. Open `.env` file and configure following variables.
@@ -54,6 +72,12 @@ npm run prod
 14.  Set a Cron job for every minutes to run `php artisan schedule:run` command from `sevit` directory.
 ```sh
 * * * * * cd /path/to/sevit && php artisan schedule:run >> /dev/null 2>&1
+```
+15. Set document root to `public/` using `.htaccess`.
+```apacheconf
+<IfModule mod_rewrite.c>
+  DirectoryIndex public/index.php
+</IfModule>
 ```
 
 Once the installation completed, you can go to your domain name and sign in using admin username (`APP_USER_USERNAME`) and password (`APP_USER_PASSWORD`) you set on `.env` file.
