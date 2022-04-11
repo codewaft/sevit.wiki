@@ -6,7 +6,7 @@
 2. Enter your username in **Username** field.
 3. Enter your password in **Password** field.
 4. Click **Sign in** button to sign in into Sevit.
-5. The page will be redirect to broadcasts page after successfull authentication.
+5. The page will be redirect to broadcasts page after successful authentication.
 <img src="https://user-images.githubusercontent.com/34391727/162711120-f3996fcd-9976-4389-8a41-e664677c31bc.png" width="640" />
 
 
