@@ -1,10 +1,14 @@
 ## Sign In
 
 1. Go to root page (/).
+<img src="https://user-images.githubusercontent.com/34391727/162710424-a08c4ee2-4e6c-4b43-ba9c-9f7cc46d357b.png" width="640" />
+
 2. Enter your username in **Username** field.
 3. Enter your password in **Password** field.
 4. Click **Sign in** button to sign in into Sevit.
 5. The page will be redirect to broadcasts page after successfull authentication.
+<img src="https://user-images.githubusercontent.com/34391727/162711120-f3996fcd-9976-4389-8a41-e664677c31bc.png" width="640" />
+
 
 ## Groups
 
@@ -12,25 +16,36 @@
 
 1. Click **Groups** menu item on sidebar.
 2. You can see all the groups you created from **Groups** table.
+<img src="https://user-images.githubusercontent.com/34391727/162711562-e8e17153-c725-449a-b23c-67a9baf26289.png" width="640" />
+
 
 ### Create group
 
 1. Click **Groups** menu item on sidebar.
 2. Click **Create group** button.
 3. Enter group title in **Title** field.
+<img src="https://user-images.githubusercontent.com/34391727/162711726-6749dd24-a33e-4550-8a71-37b533ac4a9b.png" width="640" />
+
 4. Click **Create group** button.
+<img src="https://user-images.githubusercontent.com/34391727/162712178-427da27a-6626-4ca4-b741-d347790d4373.png" width="640" />
+
 
 ### Edit group
 
 1. Click **Groups** menu item on sidebar.
 2. Click **Edit** action of the group you want to edit in groups table.
 3. Update group title in **Title** field.
+<img src="https://user-images.githubusercontent.com/34391727/162712696-b6d7aab2-a3c1-49b7-8bcf-73ecb7f626d1.png" width="640" />
+
 4. Click **Update group** button.
+<img src="https://user-images.githubusercontent.com/34391727/162712755-103cf576-9e1a-42f9-9c71-767850adabb2.png" width="640" />
 
 ### Delete group
 
 1. Click **Groups** menu item on sidebar.
 2. Click **Delete** action of the group you want to delete from groups table.
+<img src="https://user-images.githubusercontent.com/34391727/162713163-fb7b5601-c97a-448d-8448-69e3ed70771b.png" width="640" />
+
 3. Confirm the delete by clicking **YES** button of the confirm box.
 
 ## Contacts
@@ -39,6 +54,8 @@
 
 1. Click **Contacts** menu item on sidebar.
 2. You can see all the contacts you created and imported from **Contacts** table.
+<img src="https://user-images.githubusercontent.com/34391727/162713289-36f450c3-e959-42bf-b7e5-4300489b4b5d.png" width="640" />
+
 
 ### Create contact
 
@@ -46,13 +63,19 @@
 2. Click **Create contact** button.
 3. Enter phone in **Phone** field.
 4. Select groups from **Groups** field.
+<img src="https://user-images.githubusercontent.com/34391727/162713429-4a18fc04-2b36-45b1-9f3e-c16a4a844566.png" width="640" />
+
 5. Click **Create contact** button.
+<img src="https://user-images.githubusercontent.com/34391727/162716588-6afba345-2321-4828-aab5-04be3a914102.png" width="640" />
+
 
 ### Import contacts
 
 1. Click **Contacts** menu item on sidebar.
 2. Click **Import** button.
 3. Choose contact csv file by uploading to **Contacts** field.
+<img src="https://user-images.githubusercontent.com/34391727/162716983-927f64c9-ea01-428a-a984-cae41fbb1b55.png" width="640" />
+
 4. Click **Import contacts** button.
 
 ### Export contacts
@@ -60,18 +83,26 @@
 1. Click **Contacts** menu item on sidebar.
 2. Click **Export** button.
 3. Contacts will be downloaded once the data retrieved.
+<img src="https://user-images.githubusercontent.com/34391727/162717373-f7a7ddc0-038a-45e7-a716-c9fbef7001ed.png" width="640" />
+
 
 ### Edit contact
 
 1. Click **Contacts** menu item on sidebar.
 2. Click **Edit** action of the contact you want to edit in contacts table.
 3. Update groups by selecting from **Groups** field.
+<img src="https://user-images.githubusercontent.com/34391727/162717964-7fe090aa-173e-4360-af8d-a9e4295d5731.png" width="640" />
+
 4. Click **Edit contact** button.
+<img src="https://user-images.githubusercontent.com/34391727/162718475-56e493a7-ec4a-4e95-80ae-16771e02da37.png" width="640" />
+
 
 ### Delete contact
 
 1. Click **Contacts** menu item on sidebar.
 2. Click **Delete** action of the contact you want to delete from contacts table.
+<img src="https://user-images.githubusercontent.com/34391727/162721346-c6665778-ff82-4f2e-9725-a44324bb3046.png" width="640" />
+
 3. Confirm the delete by clicking **YES** button of the confirm box.
 
 ## Templates
@@ -80,6 +111,7 @@
 
 1. Click **Templates** menu item on sidebar.
 2. You can see all the templates you created from **Templates** table.
+<img src="https://user-images.githubusercontent.com/34391727/162721510-ea317006-42d2-4c95-8294-f60867004352.png" width="640" />
 
 ### Create template
 
@@ -87,7 +119,10 @@
 2. Click **Create template** button.
 3. Enter template title in **Title** field.
 4. Enter content in **Content** field.
+<img src="https://user-images.githubusercontent.com/34391727/162721764-d12ef39a-e16a-4d46-990e-6260ea471557.png" width="640" />
+
 5. Click **Create template** button.
+<img src="https://user-images.githubusercontent.com/34391727/162721825-8ffeaa55-62c7-47f7-b876-9151e8b60010.png" width="640" />
 
 ### Edit template
 
@@ -95,7 +130,10 @@
 2. Click **Edit** action of the template you want to edit in templates table.
 3. Update template title in **Title** field.
 4. Update content in **Content** field.
+<img src="https://user-images.githubusercontent.com/34391727/162721940-b739bf1a-7864-4325-b5c2-f717248f52f9.png" width="640" />
+
 5. Click **Edit template** button.
+<img src="https://user-images.githubusercontent.com/34391727/162722001-8f49dcc1-51a0-47d6-a496-849b98263821.png" width="640" />
 
 ### Delete template
 
