@@ -20,7 +20,7 @@ Sevit has a few server requirements to install on cPanel. Please make sure your 
 ## Installation
 1. Download latest Sevit release from [Releases](https://github.com/codewaft/sevit/releases).
 2. Log in to your cPanel account.
-3. Upload the downloaded package to `public_html` using **File Manager** and extract it.
+3. Upload the package to `public_html` using **File Manager** and extract it.
 4. Change directory to `sevit`.
 5. Copy example environment variable configuration file `.env.example` to `.env`.
 6. Open `.env` file and configure following variables.
