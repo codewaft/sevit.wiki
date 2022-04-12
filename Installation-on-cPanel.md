@@ -4,7 +4,7 @@ Because of these reason we'll have to create a production build from local machi
 
 Sevit is following a modern frontend development workflow using Node.js. That means to create a production build after the configuration, we need Node.js installed on the deploying machine.
 
-But unfortunately, [cPanel doesn't have official Node.js support]((https://docs.cpanel.net/knowledge-base/web-services/how-to-install-a-node.js-application/)) yet. And so, most of the cPanel based shared hosting providers don't offer Node.js support. Instead, they suggest using VPS.
+But unfortunately, [cPanel doesn't have official Node.js support](https://docs.cpanel.net/knowledge-base/web-services/how-to-install-a-node.js-application/) yet. And so, most of the cPanel based shared hosting providers don't offer Node.js support. Instead, they suggest using VPS.
 
 Because of this reason, we are providing generic installation documentation that works whether Node.js supported shared hosting or not.
 
