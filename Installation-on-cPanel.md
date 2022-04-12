@@ -1,8 +1,8 @@
-Sevit is following a modern frontend development workflow using Node.js. That means to create a production build after the configuration, we need Node.js installed on the deploying machine.
+Sevit is following a modern frontend development workflow using [Node.js](https://nodejs.org/en/). That means to create a production build after the configuration, we need Node.js installed on the deploying machine.
 
-But unfortunately, [cPanel doesn't have official Node.js support](https://docs.cpanel.net/knowledge-base/web-services/how-to-install-a-node.js-application/) yet. And so, most of the cPanel based shared hosting providers don't offer Node.js support. Instead, they suggest using VPS.
+But unfortunately, [cPanel doesn't have official Node.js support](https://docs.cpanel.net/knowledge-base/web-services/how-to-install-a-node.js-application/) yet. And so, most of the cPanel based shared hosting providers don't offer Node.js support on their servers. Instead, they suggest using VPS.
 
-Because of this reason, we are providing generic installation documentation that works whether Node.js supported shared hosting or not.
+Because of this reason, we are providing a generic installation documentation that works whether Node.js supported shared hosting or not.
 
 So the installation process is split into two parts, one [Configuration](https://github.com/codewaft/sevit/wiki/Installation-on-cPanel#Configuration-from-local-machine), from the local machine, and then [Installation](https://github.com/codewaft/sevit/wiki/Installation-on-cPanel#Installation-on-cPanel), from the cPanel server.
 
@@ -41,12 +41,11 @@ npm install
 ```sh
 npm run prod
 ```
-You can compress the `sevit` directory once the configuration completed and continue the [Installation on cPanel](https://github.com/codewaft/sevit/wiki/Installation-on-cPanel#Installation-on-cPanel).
+You can compress the `sevit` directory and continue the [Installation on cPanel](https://github.com/codewaft/sevit/wiki/Installation-on-cPanel#Installation-on-cPanel) once the configuration completed .
 
 ## Installation on cPanel
 ### Server requirements
 Sevit has a few server requirements to install on cPanel. Please make sure your server meets the following requirements before starting [installation](https://github.com/codewaft/sevit/wiki/Installation-on-cPanel#Installation).
-- [Node.js](https://nodejs.org/en/download/) 16.14.2 or later
 - [PHP](https://www.php.net/downloads.php) 8.0 or later with the following extensions enabled
   - BCMath
   - Ctype
