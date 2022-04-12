@@ -4,7 +4,7 @@ But unfortunately, [cPanel doesn't have official Node.js support](https://docs.c
 
 Because of this reason, we are providing a generic installation documentation that works whether Node.js supported shared hosting or not.
 
-So the installation process is split into two parts, one [Configuration](https://github.com/codewaft/sevit/wiki/Installation-on-cPanel#Configuration-from-local-machine), from the local machine, and then [Installation](https://github.com/codewaft/sevit/wiki/Installation-on-cPanel#Installation-on-cPanel), from the cPanel server.
+So the installation process is split into two parts, one [Configuration](https://github.com/codewaft/sevit/wiki/Installation-on-cPanel#Configuration-from-local-machine) from the local machine, and then [Installation](https://github.com/codewaft/sevit/wiki/Installation-on-cPanel#Installation-on-cPanel) from the cPanel server.
 
 ## Configuration from local machine
 ### System requirements
