@@ -85,11 +85,12 @@ php artisan view:cache
 ```sh
 * * * * * cd /path/to/public_html/sevit && php artisan schedule:run >> /dev/null 2>&1
 ```
-8.  Set document root to `sevit/public/index.php` using `.htaccess`.
+1.  Set document root to `sevit/public/index.php` by adding following configuration to your `.htaccess` file after replace `yourdomain.com` with your domain name.
 ```apacheconf
-<IfModule mod_rewrite.c>
-  DirectoryIndex sevit/public/index.php
-</IfModule>
+RewriteEngine on
+RewriteCond %{HTTP_HOST} ^yourdomain.com$ [NC,OR]
+RewriteCond %{REQUEST_URI} !sevit/public/
+RewriteRule (.*) /sevit/public/$1 [L]
 ```
 
 Once the installation completed, you can go to your domain name and sign in using admin username (`APP_USER_USERNAME`) and password (`APP_USER_PASSWORD`) you set on `.env` file.
