@@ -49,7 +49,7 @@ docker run --rm \
 ```sh
 alias sail='[ -f sail ] && bash sail || bash vendor/bin/sail'
 ```
-1. Start containers by running following command.
+8. Start containers by running following command.
 ```sh
 sail up -d
 ```
