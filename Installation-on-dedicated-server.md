@@ -21,7 +21,7 @@ Sevit has a few server requirements. Please make sure your server meets the foll
 - A web server: [Nginx](http://nginx.org/en/download.html) or [Apache](https://httpd.apache.org/download.cgi)
 
 ## Installation
-Please make sure your server meets all the [server requirements](https://github.com/codewaft/sevit/wiki/Server-requirements) before starting the installation.
+Please make sure your server meets all the [server requirements](https://github.com/codewaft/sevit/wiki/Installation-on-dedicated-server#Server-requirements) before starting the installation.
 
 1. Download latest Sevit release from [Releases](https://github.com/codewaft/sevit/releases).
 2. Copy the downloaded package to your server and extract it.
