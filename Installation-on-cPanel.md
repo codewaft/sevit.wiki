@@ -61,7 +61,7 @@ Sevit has a few server requirements to install on cPanel. Please make sure your 
   - XML
 - [Composer](https://getcomposer.org/download/) v2.3.3 or later
 ### Installation
-1. Upload the compressed package to `public_html/sevit` using **File Manager** and extract it.
+1. Upload the compressed package to `public_html` using **File Manager** and extract it.
 2. Open **Terminal** and change directory to `public_html/sevit`.
 3. Install backend dependencies using [Composer](https://getcomposer.org/download/) by running following command.
 ```sh
