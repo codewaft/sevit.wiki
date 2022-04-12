@@ -1,7 +1,3 @@
-Sevit is following modern frontend development workflow using Node.js. So in order to create a production build after the configuration, we need Node.js installed on the installing machine. But unfortunately [cPanel doesn't have official Node.js support] yet. And so most of the cPanel based shared hosting providers doesn't offer Node.js support instead they suggest to use VPS.
-
-Because of these reason we'll have to create a production build from local machine and then copy it to cPanel server to complete the installation. So the installation process split into two parts, one **Configuration**, from local machine) and then **Installation**, from cPanel server.
-
 Sevit is following a modern frontend development workflow using Node.js. That means to create a production build after the configuration, we need Node.js installed on the deploying machine.
 
 But unfortunately, [cPanel doesn't have official Node.js support](https://docs.cpanel.net/knowledge-base/web-services/how-to-install-a-node.js-application/) yet. And so, most of the cPanel based shared hosting providers don't offer Node.js support. Instead, they suggest using VPS.
