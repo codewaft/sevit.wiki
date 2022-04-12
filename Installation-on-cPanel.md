@@ -10,7 +10,7 @@ Because of this reason, we are providing generic installation documentation that
 
 So the installation process is split into two parts, one [Configuration](https://github.com/codewaft/sevit/wiki/Installation-on-cPanel#Configuration-from-local-machine), from the local machine, and then [Installation](https://github.com/codewaft/sevit/wiki/Installation-on-cPanel#Installation-on-cPanel), from the cPanel server.
 
-## 1. Configuration from local machine
+## Configuration from local machine
 ### System requirements
 Sevit has a few system requirements to configure the package from local machine. Please make sure your local machine meets the following requirements before starting [configuration](https://github.com/codewaft/sevit/wiki/Installation-on-cPanel#Configuration).
 - [Node.js](https://nodejs.org/en/download/) 16.14.2 or later
@@ -47,7 +47,7 @@ npm run prod
 ```
 You can compress the `sevit` directory once the configuration completed and continue the [Installation on cPanel](https://github.com/codewaft/sevit/wiki/Installation-on-cPanel#Installation-on-cPanel).
 
-## 2. Installation on cPanel
+## Installation on cPanel
 ### Server requirements
 Sevit has a few server requirements to install on cPanel. Please make sure your server meets the following requirements before starting [installation](https://github.com/codewaft/sevit/wiki/Installation-on-cPanel#Installation).
 - [Node.js](https://nodejs.org/en/download/) 16.14.2 or later
