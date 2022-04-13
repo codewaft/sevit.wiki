@@ -112,7 +112,7 @@ Contacts are representing phone numbers with associated [groups](#groups). You c
 2. Click **Delete** action of the contact you want to delete from contacts table.
 <img src="https://user-images.githubusercontent.com/34391727/162721346-c6665778-ff82-4f2e-9725-a44324bb3046.png" width="640" />
 
-1. Confirm delete by clicking **Yes** button from the confirm box.
+3. Confirm delete by clicking **Yes** button from the confirm box.
 
 ## Templates
 Templates are reusable message contents. Once a template created you can use that same template for multiple [broadcasts](#broadcasts).
@@ -145,7 +145,7 @@ Templates are reusable message contents. Once a template created you can use tha
 2. Click **Delete** action of the template you want to delete from templates table.
 <img src="https://user-images.githubusercontent.com/34391727/162724062-b896b575-2942-46fa-9b2b-c4c16adcff29.png" width="640" />
 
-1. Confirm delete by clicking **Yes** button from the confirm box.
+3. Confirm delete by clicking **Yes** button from the confirm box.
 
 ## Broadcasts
 Using broadcast, we can bulk send a message content in a targeted [template](#templates) to phone numbers in the targeted [groups](#groups) on a scheduled datetime.
@@ -187,11 +187,11 @@ Using broadcast, we can bulk send a message content in a targeted [template](#te
 7. Update schedule datetime in **Schedule** field.
 <img src="https://user-images.githubusercontent.com/34391727/162724855-2bf8f70e-de49-4e52-8a46-a406e31fa42a.png" width="640" />
 
-5. Click **Edit broadcast** button.
+8. Click **Edit broadcast** button.
 
 ### Delete broadcast
 1. Click **Broadcasts** from sidebar menu.
 2. Click **Delete** action of the broadcast you want to delete from broadcasts table.
 <img src="https://user-images.githubusercontent.com/34391727/162725049-9cb698c2-eb19-4877-b15f-c35f83ccbdb0.png" width="640" />
 
-1. Confirm delete by clicking **Yes** button from the confirm box.
+3. Confirm delete by clicking **Yes** button from the confirm box.
