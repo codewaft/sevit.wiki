@@ -70,7 +70,7 @@ Groups are the easiest way to group contacts. So when creating a broadcast you c
 3. Confirm delete by clicking **Yes** button from the confirm box.
 
 ## Contacts
-Contacts are using to manage phone numbers with associated [groups](#groups). You can use these groups as target of [broadcasts](#broadcasts) to represent these phone numbers.
+Contacts are representing phone numbers with associated [groups](#groups). You can use these groups as target of [broadcasts](#broadcasts) to target these phone numbers.
 
 ### View all contacts
 1. Click **Contacts** from sidebar menu.
