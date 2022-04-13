@@ -37,7 +37,7 @@
 5. You will be redirected to broadcasts after successful authentication.
 
 ## Groups
-Groups are easiest way to grouping contacts. So when creating a broadcast you can choose a specific group as target to broadcast messages to contacts in that specifig group.
+Groups are the easiest way to group contacts. So when creating a broadcast you can choose a specific group as the target to broadcast messages to contacts in that specific group.
 
 ### View all groups
 1. Click **Groups** from sidebar menu.
