@@ -13,7 +13,7 @@
   - [Edit contact](#edit-contact)
   - [Delete contact](#delete-contact)
 - [Templates](#templates)
-  - [List all templates](#list-all-templates)
+  - [View all templates](#view-all-templates)
   - [Create template](#create-template)
   - [Edit template](#edit-template)
   - [Delete template](#delete-template)
@@ -115,42 +115,37 @@ Contacts are representing phone numbers with associated [groups](#groups). You c
 1. Confirm delete by clicking **Yes** button from the confirm box.
 
 ## Templates
+Templates are reusable message contents. Once a template created you can use that same template for multiple [broadcasts](#broadcasts).
 
-### List all templates
-
-1. Click **Templates** menu item on sidebar.
+### View all templates
+1. Click **Templates** from sidebar menu.
 2. You can see all the templates you created from **Templates** table.
 <img src="https://user-images.githubusercontent.com/34391727/162721510-ea317006-42d2-4c95-8294-f60867004352.png" width="640" />
 
 ### Create template
-
-1. Click **Templates** menu item on sidebar.
+1. Click **Templates** from sidebar menu.
 2. Click **Create template** button.
 3. Enter template title in **Title** field.
 4. Enter content in **Content** field.
 <img src="https://user-images.githubusercontent.com/34391727/162721764-d12ef39a-e16a-4d46-990e-6260ea471557.png" width="640" />
 
 5. Click **Create template** button.
-<img src="https://user-images.githubusercontent.com/34391727/162721825-8ffeaa55-62c7-47f7-b876-9151e8b60010.png" width="640" />
 
 ### Edit template
-
-1. Click **Templates** menu item on sidebar.
-2. Click **Edit** action of the template you want to edit in templates table.
+1. Click **Templates** from sidebar menu.
+2. Click **Edit** action of the template you want to edit from templates table.
 3. Update template title in **Title** field.
 4. Update content in **Content** field.
 <img src="https://user-images.githubusercontent.com/34391727/162721940-b739bf1a-7864-4325-b5c2-f717248f52f9.png" width="640" />
 
 5. Click **Edit template** button.
-<img src="https://user-images.githubusercontent.com/34391727/162722001-8f49dcc1-51a0-47d6-a496-849b98263821.png" width="640" />
 
 ### Delete template
-
-1. Click **Templates** menu item on sidebar.
+1. Click **Templates** from sidebar menu.
 2. Click **Delete** action of the template you want to delete from templates table.
 <img src="https://user-images.githubusercontent.com/34391727/162724062-b896b575-2942-46fa-9b2b-c4c16adcff29.png" width="640" />
 
-3. Confirm the delete by clicking **YES** button on the confirm box.
+1. Confirm delete by clicking **Yes** button from the confirm box.
 
 ## Broadcasts
 
