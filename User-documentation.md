@@ -26,14 +26,16 @@
   - [Delete broadcast](#delete-broadcast)
 
 ## Getting started
+Sevit administration console is authentication protected with username and password. You can set the administrator username and password when configuring the Sevit package for installation. You can use this credential to sign in to Sevit after successful installation.
 
 ### Sign in
+
 1. Go to your Sevit installed domain name.
 2. Enter your username in **Username** field.
 3. Enter your password in **Password** field.
 <img src="https://user-images.githubusercontent.com/34391727/162710424-a08c4ee2-4e6c-4b43-ba9c-9f7cc46d357b.png" width="640" />
 
-4. Click **Sign in** button to sign in into Sevit.
+4. Click **Sign in** button to sign in to Sevit.
 5. You will be redirected to broadcasts after successful authentication.
 
 ## Groups
