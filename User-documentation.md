@@ -6,7 +6,7 @@
   - [Edit group](#edit-group)
   - [Delete group](#delete-group)
 - [Contacts](#contacts)
-  - [List all contacts](#list-all-contacts)
+  - [View all contacts](#view-all-contacts)
   - [Create contact](#create-contact)
   - [Import contacts](#import-contacts)
   - [Export contacts](#export-contacts)
@@ -70,61 +70,49 @@ Groups are the easiest way to group contacts. So when creating a broadcast you c
 3. Confirm delete by clicking **Yes** button from the confirm box.
 
 ## Contacts
+Contacts are using to manage phone numbers with associated [groups](#groups). You can use these groups as target of [broadcasts](#broadcasts) to represent these phone numbers.
 
-### List all contacts
-
-1. Click **Contacts** menu item on sidebar.
+### View all contacts
+1. Click **Contacts** from sidebar menu.
 2. You can see all the contacts you created and imported from **Contacts** table.
 <img src="https://user-images.githubusercontent.com/34391727/162713289-36f450c3-e959-42bf-b7e5-4300489b4b5d.png" width="640" />
 
-
 ### Create contact
-
-1. Click **Contacts** menu item on sidebar.
+1. Click **Contacts** from sidebar menu.
 2. Click **Create contact** button.
-3. Enter phone in **Phone** field.
+3. Enter phone number in **Phone** field.
 4. Select groups from **Groups** field.
 <img src="https://user-images.githubusercontent.com/34391727/162713429-4a18fc04-2b36-45b1-9f3e-c16a4a844566.png" width="640" />
 
 5. Click **Create contact** button.
-<img src="https://user-images.githubusercontent.com/34391727/162716588-6afba345-2321-4828-aab5-04be3a914102.png" width="640" />
-
 
 ### Import contacts
-
-1. Click **Contacts** menu item on sidebar.
+1. Click **Contacts** from sidebar menu.
 2. Click **Import** button.
-3. Choose contact csv file by uploading it to **Contacts** field.
+3. Upload `contacts.csv` in **Contacts** field.
 <img src="https://user-images.githubusercontent.com/34391727/162716983-927f64c9-ea01-428a-a984-cae41fbb1b55.png" width="640" />
 
 4. Click **Import contacts** button.
 
 ### Export contacts
-
-1. Click **Contacts** menu item on sidebar.
+1. Click **Contacts** from sidebar menu.
 2. Click **Export** button.
-3. Contacts will be downloaded once the data is retrieved.
 <img src="https://user-images.githubusercontent.com/34391727/162717373-f7a7ddc0-038a-45e7-a716-c9fbef7001ed.png" width="640" />
 
-
 ### Edit contact
-
-1. Click **Contacts** menu item on sidebar.
-2. Click **Edit** action of the contact you want to edit in contacts table.
-3. Update groups by selecting from **Groups** field.
+1. Click **Contacts** from sidebar menu.
+2. Click **Edit** action of the contact you want to edit from contacts table.
+3. Update groups from **Groups** field.
 <img src="https://user-images.githubusercontent.com/34391727/162717964-7fe090aa-173e-4360-af8d-a9e4295d5731.png" width="640" />
 
 4. Click **Edit contact** button.
-<img src="https://user-images.githubusercontent.com/34391727/162718475-56e493a7-ec4a-4e95-80ae-16771e02da37.png" width="640" />
-
 
 ### Delete contact
-
-1. Click **Contacts** menu item on sidebar.
+1. Click **Contacts** from sidebar menu.
 2. Click **Delete** action of the contact you want to delete from contacts table.
 <img src="https://user-images.githubusercontent.com/34391727/162721346-c6665778-ff82-4f2e-9725-a44324bb3046.png" width="640" />
 
-3. Confirm the delete by clicking **YES** button on the confirm box.
+1. Confirm delete by clicking **Yes** button from the confirm box.
 
 ## Templates
 
