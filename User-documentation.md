@@ -1,52 +1,69 @@
-## Sign In
+- [Getting started](#getting-started)
+  - [Sign in](#sign-in)
+- [Groups](#groups)
+  - [View all groups](#view-all-groups)
+  - [Create group](#create-group)
+  - [Edit group](#edit-group)
+  - [Delete group](#delete-group)
+- [Contacts](#contacts)
+  - [List all contacts](#list-all-contacts)
+  - [Create contact](#create-contact)
+  - [Import contacts](#import-contacts)
+  - [Export contacts](#export-contacts)
+  - [Edit contact](#edit-contact)
+  - [Delete contact](#delete-contact)
+- [Templates](#templates)
+  - [List all templates](#list-all-templates)
+  - [Create template](#create-template)
+  - [Edit template](#edit-template)
+  - [Delete template](#delete-template)
+- [Broadcasts](#broadcasts)
+  - [List all broadcasts](#list-all-broadcasts)
+  - [Create broadcast](#create-broadcast)
+  - [View broadcast](#view-broadcast)
+  - [View broadcast messages](#view-broadcast-messages)
+  - [Edit broadcast](#edit-broadcast)
+  - [Delete broadcast](#delete-broadcast)
 
-1. Go to root page (/).
-<img src="https://user-images.githubusercontent.com/34391727/162710424-a08c4ee2-4e6c-4b43-ba9c-9f7cc46d357b.png" width="640" />
+## Getting started
 
+### Sign in
+1. Go to your Sevit installed domain name.
 2. Enter your username in **Username** field.
 3. Enter your password in **Password** field.
-4. Click **Sign in** button to sign in into Sevit.
-5. The page will be redirected to broadcasts page after successful authentication.
-<img src="https://user-images.githubusercontent.com/34391727/162711120-f3996fcd-9976-4389-8a41-e664677c31bc.png" width="640" />
+<img src="https://user-images.githubusercontent.com/34391727/162710424-a08c4ee2-4e6c-4b43-ba9c-9f7cc46d357b.png" width="640" />
 
+4. Click **Sign in** button to sign in into Sevit.
+5. You will be redirected to broadcasts after successful authentication.
 
 ## Groups
-
-### List all groups
-
-1. Click **Groups** menu item on sidebar.
+### View all groups
+1. Click **Groups** from sidebar menu.
 2. You can see all the groups you created from **Groups** table.
 <img src="https://user-images.githubusercontent.com/34391727/162711562-e8e17153-c725-449a-b23c-67a9baf26289.png" width="640" />
 
-
 ### Create group
-
-1. Click **Groups** menu item on sidebar.
+1. Click **Groups** from sidebar menu.
 2. Click **Create group** button.
 3. Enter group title in **Title** field.
 <img src="https://user-images.githubusercontent.com/34391727/162711726-6749dd24-a33e-4550-8a71-37b533ac4a9b.png" width="640" />
 
 4. Click **Create group** button.
-<img src="https://user-images.githubusercontent.com/34391727/162712178-427da27a-6626-4ca4-b741-d347790d4373.png" width="640" />
-
 
 ### Edit group
-
-1. Click **Groups** menu item on sidebar.
-2. Click **Edit** action of the group you want to edit in groups table.
+1. Click **Groups** from sidebar menu.
+2. Click **Edit** action of the group you want to edit from groups table.
 3. Update group title in **Title** field.
 <img src="https://user-images.githubusercontent.com/34391727/162712696-b6d7aab2-a3c1-49b7-8bcf-73ecb7f626d1.png" width="640" />
 
 4. Click **Update group** button.
-<img src="https://user-images.githubusercontent.com/34391727/162712755-103cf576-9e1a-42f9-9c71-767850adabb2.png" width="640" />
 
 ### Delete group
-
-1. Click **Groups** menu item on sidebar.
+1. Click **Groups** from sidebar menu.
 2. Click **Delete** action of the group you want to delete from groups table.
 <img src="https://user-images.githubusercontent.com/34391727/162713163-fb7b5601-c97a-448d-8448-69e3ed70771b.png" width="640" />
 
-3. Confirm the delete by clicking **YES** button on the confirm box.
+3. Confirm delete by clicking **Yes** button from the confirm box.
 
 ## Contacts
 
