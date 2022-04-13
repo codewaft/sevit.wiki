@@ -18,7 +18,7 @@
   - [Edit template](#edit-template)
   - [Delete template](#delete-template)
 - [Broadcasts](#broadcasts)
-  - [List all broadcasts](#list-all-broadcasts)
+  - [View all broadcasts](#view-all-broadcasts)
   - [Create broadcast](#create-broadcast)
   - [View broadcast](#view-broadcast)
   - [View broadcast messages](#view-broadcast-messages)
@@ -148,57 +148,50 @@ Templates are reusable message contents. Once a template created you can use tha
 1. Confirm delete by clicking **Yes** button from the confirm box.
 
 ## Broadcasts
+Using broadcast, we can bulk send a message content in a targeted [template](#templates) to phone numbers in the targeted [groups](#groups) on a scheduled datetime.
 
-### List all broadcasts
-
-1. Click **Broadcasts** menu item on sidebar.
+### View all broadcasts
+1. Click **Broadcasts** from sidebar menu.
 2. You can see all the broadcasts you created from **Broadcasts** table.
 <img src="https://user-images.githubusercontent.com/34391727/162724221-e93bdaba-6c74-4b9b-bed7-3a14272cc360.png" width="640" />
 
 ### Create broadcast
-
-1. Click **Broadcasts** menu item on sidebar.
+1. Click **Broadcasts** from sidebar menu.
 2. Click **Create broadcast** button.
 3. Enter broadcast title in **Title** field.
 4. Select template in **Template** field.
 5. Select target in **Target** field.
-6. Select groups in **Groups** field if target is **Groups**.
-7. Choose schedule time in **Schedule** field.
+6. Select groups in **Groups** field if you chose target as **Groups**.
+7. Set a schedule datetime in **Schedule** field.
 <img src="https://user-images.githubusercontent.com/34391727/162724384-4098f17f-88df-4426-8923-d378da1c8f71.png" width="640" />
 
 8. Click **Create broadcast** button.
-<img src="https://user-images.githubusercontent.com/34391727/162724468-4ad75841-73ed-445f-9e18-afd230657f74.png" width="640" />
 
 ### View broadcast
-
-1. Click **Broadcasts** menu item on sidebar.
-2. Click **View** action of the broadcast you want to view in broadcasts table.
+1. Click **Broadcasts** from sidebar menu.
+2. Click **View** action of the broadcast you want to view from broadcasts table.
 <img src="https://user-images.githubusercontent.com/34391727/162724628-05f79c66-8fd0-48aa-8fcf-3880e2a31ff7.png" width="640" />
 
 ### View broadcast messages
-
-1. Click **Broadcasts** menu item on sidebar.
-2. Click **Messages** action of the broadcast you want to view broadcast messages in broadcasts table.
+1. Click **Broadcasts** from sidebar menu.
+2. Click **Messages** action of the broadcast you want to view messages from broadcasts table.
 <img src="https://user-images.githubusercontent.com/34391727/162724732-924b8ff3-efcd-444a-9c10-6166823b57d8.png" width="640" />
 
 ### Edit broadcast
-
-1. Click **Broadcasts** menu item on sidebar.
-2. Click **Edit** action of the broadcast you want to edit in broadcasts table.
+1. Click **Broadcasts** from sidebar menu.
+2. Click **Edit** action of the broadcast you want to edit from broadcasts table.
 3. Update broadcast title in **Title** field.
 4. Update template in **Template** field.
 5. Update target in **Target** field.
-6. Update groups in **Groups** field if target is **Groups**.
-7. Update schedule time in **Schedule** field.
+6. Update groups in **Groups** field if you chose target as **Groups**.
+7. Update schedule datetime in **Schedule** field.
 <img src="https://user-images.githubusercontent.com/34391727/162724855-2bf8f70e-de49-4e52-8a46-a406e31fa42a.png" width="640" />
 
 5. Click **Edit broadcast** button.
-<img src="https://user-images.githubusercontent.com/34391727/162724955-00dba2e3-647d-4a3e-8de2-067b23ca49a8.png" width="640" />
 
 ### Delete broadcast
-
-1. Click **Broadcasts** menu item on sidebar.
+1. Click **Broadcasts** from sidebar menu.
 2. Click **Delete** action of the broadcast you want to delete from broadcasts table.
 <img src="https://user-images.githubusercontent.com/34391727/162725049-9cb698c2-eb19-4877-b15f-c35f83ccbdb0.png" width="640" />
 
-3. Confirm the delete by clicking **YES** button on the confirm box.
+1. Confirm delete by clicking **Yes** button from the confirm box.
