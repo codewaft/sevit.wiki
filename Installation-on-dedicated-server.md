@@ -72,10 +72,15 @@ npm install
 ```sh
 npm run prod
 ```
-12.  Set a Cron job for every minutes to run `php artisan schedule:run` command from `sevit` directory.
+12. Set a Cron job for every minutes to run `php artisan schedule:run` command from `sevit` directory.
 ```sh
 * * * * * cd /path/to/sevit && php artisan schedule:run >> /dev/null 2>&1
 ```
-13.   Configure your web server as document root as `sevit/public` directory. You can find sample web server configuration files for Nginx (`nginx.conf`) and Apache (`apache.conf`) from `sevit` directory.
+13. Set proper permission to webserver to access `storage` and `bootstrap/cache` directories.
+```sh
+sudo chown -R $USER:www-data storage bootstrap/cache
+chmod -R 775 storage  bootstrap/cache
+```
+14. Configure your web server as document root as `sevit/public` directory. You can find sample web server configuration files for Nginx (`nginx.conf`) and Apache (`apache.conf`) from `sevit` directory.
 
 Once the installation completed, you can go to your domain name and sign in using admin username (`APP_USER_USERNAME`) and password (`APP_USER_PASSWORD`) you set on `.env` file.
