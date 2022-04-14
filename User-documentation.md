@@ -105,7 +105,7 @@ Contacts are representing phone numbers with associated [groups](#groups). You c
 3. Update groups from **Groups** field.
 <img src="https://user-images.githubusercontent.com/34391727/162717964-7fe090aa-173e-4360-af8d-a9e4295d5731.png" width="640" />
 
-4. Click **Edit contact** button.
+4. Click **Update contact** button.
 
 ### Delete contact
 1. Click **Contacts** from sidebar menu.
@@ -138,7 +138,7 @@ Templates are reusable message contents. Once a template created you can use tha
 4. Update content in **Content** field.
 <img src="https://user-images.githubusercontent.com/34391727/162721940-b739bf1a-7864-4325-b5c2-f717248f52f9.png" width="640" />
 
-5. Click **Edit template** button.
+5. Click **Update template** button.
 
 ### Delete template
 1. Click **Templates** from sidebar menu.
@@ -187,7 +187,7 @@ Using broadcast, we can bulk send a message content in a targeted [template](#te
 7. Update schedule datetime in **Schedule** field.
 <img src="https://user-images.githubusercontent.com/34391727/162724855-2bf8f70e-de49-4e52-8a46-a406e31fa42a.png" width="640" />
 
-8. Click **Edit broadcast** button.
+8. Click **Update broadcast** button.
 
 ### Delete broadcast
 1. Click **Broadcasts** from sidebar menu.
