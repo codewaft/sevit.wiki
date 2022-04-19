@@ -1,7 +1,3 @@
-<a href="https://youtu.be/oY0pJJsygrI">
-  <img src="https://user-images.githubusercontent.com/11629673/163992129-6bcc8fca-4903-44f7-ae94-9af39be2743f.jpeg" width="560">
-</a>
-
 ## Server requirements
 Sevit has a few server requirements. Please make sure your server meets the following requirements before starting [installation](https://github.com/codewaft/sevit/wiki/Installation-on-dedicated-server#Installation).
 
@@ -88,3 +84,8 @@ chmod -R 775 storage  bootstrap/cache
 14. Configure your web server as document root as `sevit/public` directory. You can find sample web server configuration files for Nginx (`nginx.conf`) and Apache (`apache.conf`) from `sevit` directory.
 
 Once the installation completed, you can go to your domain name and sign in using admin username (`APP_USER_USERNAME`) and password (`APP_USER_PASSWORD`) you set on `.env` file.
+
+## Video walkthrough
+<a href="https://youtu.be/oY0pJJsygrI">
+  <img src="https://user-images.githubusercontent.com/11629673/163992129-6bcc8fca-4903-44f7-ae94-9af39be2743f.jpeg" width="560">
+</a>
