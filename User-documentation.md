@@ -1,3 +1,7 @@
+<a href="https://youtu.be/h_VExTd60E8">
+  <img src="https://user-images.githubusercontent.com/11629673/163993086-0810748b-a7c5-4c24-ae7c-03ad55d74469.jpeg" width="560">
+</a>
+
 - [Getting started](#getting-started)
   - [Sign in](#sign-in)
 - [Groups](#groups)

@@ -1,3 +1,7 @@
+<a href="https://youtu.be/oY0pJJsygrI">
+  <img src="https://user-images.githubusercontent.com/11629673/163992129-6bcc8fca-4903-44f7-ae94-9af39be2743f.jpeg" width="560">
+</a>
+
 ## Server requirements
 Sevit has a few server requirements. Please make sure your server meets the following requirements before starting [installation](https://github.com/codewaft/sevit/wiki/Installation-on-dedicated-server#Installation).
 
