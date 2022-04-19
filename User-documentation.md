@@ -1,7 +1,3 @@
-<a href="https://youtu.be/h_VExTd60E8">
-  <img src="https://user-images.githubusercontent.com/11629673/163993086-0810748b-a7c5-4c24-ae7c-03ad55d74469.jpeg" width="560">
-</a>
-
 - [Getting started](#getting-started)
   - [Sign in](#sign-in)
 - [Groups](#groups)
@@ -199,3 +195,8 @@ Using broadcast, we can bulk send a message content in a targeted [template](#te
 <img src="https://user-images.githubusercontent.com/34391727/162725049-9cb698c2-eb19-4877-b15f-c35f83ccbdb0.png" width="640" />
 
 3. Confirm delete by clicking **Yes** button from the confirm box.
+
+## Video walkthrough
+<a href="https://youtu.be/h_VExTd60E8">
+  <img src="https://user-images.githubusercontent.com/11629673/163994679-4f5c698c-7c69-42ba-8b2c-ea1074db6928.jpeg" width="560">
+</a>
