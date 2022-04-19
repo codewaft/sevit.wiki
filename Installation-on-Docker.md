@@ -1,7 +1,3 @@
-<a href="https://youtu.be/2jqXFVonVcA">
-  <img src="https://user-images.githubusercontent.com/11629673/163992895-14c08624-bc45-491f-94a2-165635d81e9e.jpeg" width="560">
-</a>
-
 ## Server requirements
 Sevit has a few server requirements to install on Docker. Please make sure your server meets the following requirements before starting [installation](https://github.com/codewaft/sevit/wiki/Installation-on-Docker#Installation).
 
@@ -85,3 +81,8 @@ sail npm run prod
 ```
 
 Once the installation completed, you can go to your domain name and sign in using admin username (`APP_USER_USERNAME`) and password (`APP_USER_PASSWORD`) you set on `.env` file.
+
+## Video walkthrough
+<a href="https://youtu.be/2jqXFVonVcA">
+  <img src="https://user-images.githubusercontent.com/11629673/163996082-4ffd5f87-6553-442e-a4b0-7e58286029b4.jpeg" width="560">
+</a>
