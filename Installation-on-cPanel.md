@@ -1,7 +1,3 @@
-<a href="https://youtu.be/55QrkRMjG5A">
-  <img src="https://user-images.githubusercontent.com/11629673/163992639-0dcd0875-2489-445b-9f66-4b379808e361.jpeg" width="560">
-</a>
-
 Sevit is following a modern frontend development workflow using [Node.js](https://nodejs.org/en/). That means to create a production build after the configuration, we need Node.js installed on the deploying machine.
 
 But unfortunately, [cPanel doesn't have official Node.js support](https://docs.cpanel.net/knowledge-base/web-services/how-to-install-a-node.js-application/) yet. And so, most of the cPanel based shared hosting providers don't offer Node.js support on their servers. Instead, they suggest using VPS.
@@ -98,3 +94,8 @@ RewriteRule (.*) /sevit/public/$1 [L]
 ```
 
 Once the installation completed, you can go to your domain name and sign in using admin username (`APP_USER_USERNAME`) and password (`APP_USER_PASSWORD`) you set on `.env` file.
+
+## Video walkthrough
+<a href="https://youtu.be/55QrkRMjG5A">
+  <img src="https://user-images.githubusercontent.com/11629673/163996409-412bcf50-7d18-41e4-9902-d5d07b22377c.jpeg" width="560">
+</a>
